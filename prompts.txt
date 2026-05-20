@@ -1,0 +1,43 @@
+prompts 1 :
+<!--crea un navbar hero y section de servicios -->
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+<section class="hero">
+    <h1>Welcome to Our Website</h1>
+    <p>Your one-stop solution for all your needs.</p>
+    <a href="#" class="btn">Learn More</a>
+</section>
+<section class="services">
+    <h2>Our Services</h2>
+    <div class="service">
+        <h3>Service One</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+    <div class="service">
+        <h3>Service Two</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+    <div class="service">
+        <h3>Service Three</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+</section>
+
+utilidad: agiliarza la escritura de el codigo  
+prompts 2:
+
+.hero{
+    background: url('hero.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
